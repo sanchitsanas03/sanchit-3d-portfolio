@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080611">
+  <meta name="description" content="Sanchit's personal portfolio — Data Science student exploring AI, code and creative technology.">
+  <title>SANCHIT — 3D Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sanchit home"><span class="brand-mark">S</span><span>SANCHIT<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home" class="active">HOME</a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+    </nav>
+    <a class="header-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> PLAYER 01 &nbsp;·&nbsp; PORTFOLIO ONLINE</p>
+        <p class="intro-line">HELLO, I'M</p>
+        <h1 class="hero-title" data-text="SANCHIT">SANCHIT<span class="title-cursor">_</span></h1>
+        <h2 class="hero-subtitle">DATA SCIENCE <span>STUDENT</span></h2>
+        <p class="hero-description">Exploring the worlds of <strong>AI, data and technology.</strong><br>Learning today. Building what's next.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">EXPLORE MY WORK <span>↘</span></a>
+          <a class="button button-ghost" href="#about">DISCOVER MORE</a>
+        </div>
+        <div class="hero-meta"><span><i></i> FY BSc · DATA SCIENCE</span><span>INDIA <b>↗</b></span></div>
+      </div>
+
+      <div class="hero-stage" aria-label="Animated futuristic 3D gaming-inspired scene">
+        <div class="stage-orbit orbit-one"></div><div class="stage-orbit orbit-two"></div>
+        <div class="stage-ring ring-a"></div><div class="stage-ring ring-b"></div>
+        <div class="holo-platform"><div class="platform-top"></div><div class="platform-side"></div></div>
+        <div class="core-cube">
+          <div class="cube-face front">S</div><div class="cube-face back">01</div>
+          <div class="cube-face right">AI</div><div class="cube-face left">DS</div>
+          <div class="cube-face top">✦</div><div class="cube-face bottom">+</div>
+        </div>
+        <div class="floating-chip chip-top">CREATIVE MODE <b>ON</b></div>
+        <div class="floating-chip chip-bottom"><span class="mini-pulse"></span> BUILDING THE FUTURE</div>
+        <div class="stage-cross cross-one">＋</div><div class="stage-cross cross-two">✳</div>
+        <div class="stage-label">FIG. 001 — DIGITAL CORE</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / PLAYER PROFILE</p><h2>BEHIND THE <span>SCREEN.</span></h2></div>
+      <div class="about-layout">
+        <div class="photo-frame reveal">
+          <div class="photo-corner corner-tl"></div><div class="photo-corner corner-br"></div>
+          <img src="assets/profile-photo.jpg" alt="Sanchit's profile portrait" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><div class="avatar-symbol">S</div><span>YOUR PHOTO GOES HERE</span><small>Add your picture as <b>profile-photo.jpg</b><br>inside the assets folder.</small></div>
+          <div class="photo-tag">PLAYER PROFILE // 001</div>
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow">NICE TO MEET YOU</p>
+          <h3>I'm Sanchit.<br><span>Curious by nature.</span></h3>
+          <p>I'm a first-year BSc Data Science student interested in technology, problem-solving and the possibilities of Artificial Intelligence. I'm at the beginning of my journey, learning step by step and turning ideas into practical projects.</p>
+          <p>This portfolio is my digital space to share what I'm learning, what I'm building and where I'm headed.</p>
+          <div class="profile-stats"><div><strong>01<span>+</span></strong><small>STUDENT JOURNEY</small></div><div><strong>∞</strong><small>IDEAS TO EXPLORE</small></div><div><strong>24/7</strong><small>LEARNING MODE</small></div></div>
+          <div class="profile-line"><span>NAME</span><b>Sanchit Santosh Sanas</b></div>
+          <div class="profile-line"><span>EDUCATION</span><b>FY BSc — Data Science</b></div>
+          <div class="profile-line"><span>INTERESTS</span><b>AI · Data · Technology</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">02 / LOADOUT</p><h2>MY CURRENT <span>ARSENAL.</span></h2><p class="section-note">Tools and topics I'm learning and practising. This list will grow as I do.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><div class="skill-icon">Py</div><div><h3>PYTHON</h3><p>Programming fundamentals</p><span class="skill-state">LEARNING</span></div><span class="card-index">01</span></article>
+        <article class="skill-card reveal"><div class="skill-icon">SQL</div><div><h3>SQL</h3><p>Databases and queries</p><span class="skill-state">PRACTISING</span></div><span class="card-index">02</span></article>
+        <article class="skill-card reveal"><div class="skill-icon">DS</div><div><h3>DATA SCIENCE</h3><p>Statistics and data concepts</p><span class="skill-state">LEARNING</span></div><span class="card-index">03</span></article>
+        <article class="skill-card reveal"><div class="skill-icon">AI</div><div><h3>ARTIFICIAL INTELLIGENCE</h3><p>Exploring AI and machine learning</p><span class="skill-state">EXPLORING</span></div><span class="card-index">04</span></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><div><h3>HTML & CSS</h3><p>Building web experiences</p><span class="skill-state">EXPLORING</span></div><span class="card-index">05</span></article>
+        <article class="skill-card reveal"><div class="skill-icon">✦</div><div><h3>CREATIVE THINKING</h3><p>Ideas, design and problem-solving</p><span class="skill-state">ALWAYS ON</span></div><span class="card-index">06</span></article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / MISSIONS</p><h2>SELECTED <span>PROJECTS.</span></h2><p class="section-note">A starting collection — more builds coming soon.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-visual visual-db"><div class="database-stack"><i></i><i></i><i></i></div><span>DATA / 001</span></div><div class="project-info"><div class="project-type">DBMS · ACADEMIC PROJECT</div><h3>GYM MEMBERSHIP SYSTEM</h3><p>A database design concept for managing gym members and membership information.</p><div class="project-tags"><span>SQL</span><span>DBMS</span><span>ER DIAGRAM</span></div></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-web"><div class="web-window"><div class="window-dots">● ● ●</div><div class="window-lines"><i></i><i></i><i></i></div><b>HELLO, WORLD.</b></div><span>WEB / 002</span></div><div class="project-info"><div class="project-type">PERSONAL BUILD</div><h3>3D GAMING PORTFOLIO</h3><p>This interactive portfolio website — designed as a futuristic digital identity.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div></div></article>
+        <article class="project-card project-soon reveal"><div class="project-visual visual-soon"><div class="coming-symbol">＋</div><span>LOCKED / 003</span></div><div class="project-info"><div class="project-type">NEXT MISSION</div><h3>COMING SOON</h3><p>My next project will appear here as I keep learning and building.</p><div class="project-tags"><span>IN PROGRESS</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel reveal"><div class="contact-grid"></div><p class="eyebrow">04 / OPEN CHANNEL</p><h2>LET'S BUILD<br><span>SOMETHING COOL.</span></h2><p>Have an idea, a project or an opportunity? I'd love to connect.</p>
+        <a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">SEND ME AN EMAIL <span>↗</span></a>
+        <div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/sanchit.offroute/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div>
+        <div class="contact-orb"><div></div></div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>SANCHIT<span class="brand-dot">.</span></span></a><span>DESIGNED TO EVOLVE <b>✦</b> © <span id="year"></span> SANCHIT</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

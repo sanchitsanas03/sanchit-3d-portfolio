@@ -1,0 +1,2 @@
+Add your personal portrait photo in this folder and name it profile-photo.jpg.
+The website will display it automatically in the About section.
